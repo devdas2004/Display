@@ -1,0 +1,20 @@
+/* .container{
+    background-color: blue;
+    display: flex;
+    flex-direction: row-reverse ;
+    justify-items: flex-start;
+    align-items: calc() ;
+}
+
+.container div{
+    color: white;
+background-color: blueviolet;
+width: 50px;
+height: 50px;
+font-family: 'Times New Roman', Times, serif;
+text-align: center;
+margin-left: 20px;
+font-size: 20;
+margin-top: 20px;
+padding: 20px;
+} */
